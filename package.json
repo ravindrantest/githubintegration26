@@ -6,7 +6,8 @@
   "scripts": {
     "test": "playwright test",
     "test:login": "playwright test tests/login.spec.ts",
-    "test:create-lead": "playwright test tests/create-lead.spec.ts"
+    "test:create-lead": "playwright test tests/create-lead.spec.ts",
+    "test:create-account": "playwright test tests/create-account.spec.ts"
   },
   "keywords": [],
   "author": "",

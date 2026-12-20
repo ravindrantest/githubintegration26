@@ -6,8 +6,8 @@ export class LoginPage {
   readonly loginButton: Locator;
 
   constructor(private readonly page: Page) {
-    this.username = page.getByLabel('Username');
-    this.password = page.getByLabel('Password');
+    this.username = page.locator('#username');
+    this.password = page.locator('#password');
     this.loginButton = page.getByRole('button', { name: 'Login' });
   }
 
